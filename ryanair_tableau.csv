@@ -1,0 +1,54 @@
+Section,Order,Label,Series,Value,Start
+Trend,1,FY23 Q1,Revenue,2601.5,0
+Trend,1,FY23 Q1,Costs,2381.9,0
+Trend,2,FY23 Q2,Revenue,4014.6,0
+Trend,2,FY23 Q2,Costs,2596.0,0
+Trend,3,FY23 Q3,Revenue,2312.1,0
+Trend,3,FY23 Q3,Costs,2150.4,0
+Trend,4,FY23 Q4,Revenue,1847.0,0
+Trend,4,FY23 Q4,Costs,2073.8,0
+Trend,5,FY24 Q1,Revenue,3649.3,0
+Trend,5,FY24 Q1,Costs,2938.1,0
+Trend,6,FY24 Q2,Revenue,4925.9,0
+Trend,6,FY24 Q2,Costs,3221.3,0
+Trend,7,FY24 Q3,Revenue,2698.7,0
+Trend,7,FY24 Q3,Costs,2717.6,0
+Trend,8,FY24 Q4,Revenue,2169.9,0
+Trend,8,FY24 Q4,Costs,2506.1,0
+Trend,9,FY25 Q1,Revenue,3626.1,0
+Trend,9,FY25 Q1,Costs,3260.4,0
+Trend,10,FY25 Q2,Revenue,5065.9,0
+Trend,10,FY25 Q2,Costs,3417.1,0
+Trend,11,FY25 Q3,Revenue,2959.2,0
+Trend,11,FY25 Q3,Costs,2926.6,0
+Trend,12,FY25 Q4,Revenue,2297.3,0
+Trend,12,FY25 Q4,Costs,2786.4,0
+Trend,13,FY26 Q1,Revenue,4337.6,0
+Trend,13,FY26 Q1,Costs,3424.3,0
+Trend,14,FY26 Q2,Revenue,5479.9,0
+Trend,14,FY26 Q2,Costs,3532.7,0
+Trend,15,FY26 Q3,Revenue,3214.2,0
+Trend,15,FY26 Q3,Costs,3111.0,0
+Trend,16,FY26 Q4,Revenue,2512.6,0
+Trend,16,FY26 Q4,Costs,3017.1,0
+Trend,17,FY27 Q1,Revenue,4384.1,0
+Trend,17,FY27 Q1,Costs,3808.7,0
+Trend,18,FY27 Q2,Revenue,5697.9,0
+Trend,18,FY27 Q2,Costs,3878.0,0
+Bridge,1,Forecast,Total,3352.3,0
+Bridge,2,Passengers,Better,48.4,3352.3
+Bridge,3,Fares,Worse,-902.1,3400.7
+Bridge,4,Ancillary,Better,43.2,2498.6
+Bridge,5,Fuel,Worse,-283.3,2541.7
+Bridge,6,Other variable,Better,15.2,2258.4
+Bridge,7,Fixed costs,Better,121.7,2273.6
+Bridge,8,Actual,Total,2395.3,0
+Per passenger,1,Last year,Revenue,82.5,0
+Per passenger,1,Last year,Cost,58.5,0
+Per passenger,2,Forecast,Revenue,87.0,0
+Per passenger,2,Forecast,Cost,60.1,0
+Per passenger,3,Actual,Revenue,80.1,0
+Per passenger,3,Actual,Cost,61.1,0
+Q3 forecast,1,Fares flat,Range,-38.2,0
+Q3 forecast,2,Fares +2%,Base,4.0,0
+Q3 forecast,3,Fares +4%,Range,46.2,0
