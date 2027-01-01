@@ -2,12 +2,18 @@
 
 An FP&A style project using Ryanair's published results from FY23 to H1 FY27 (year end 31 March).
 
-**Tools:** Python (pandas, matplotlib), SQL (SQLite)
+**Tools:** Python (pandas, matplotlib), SQL (SQLite), Tableau Public
+
+**Dashboard:** https://public.tableau.com/app/profile/vaibhav.joshi1225/viz/RyanairForecastvsActualH1FY27/RyanairforecastversusactualH1FY27
+
+![Dashboard](ryanair_dashboard.png)
 
 ## Question
 How well can simple methods forecast Ryanair's revenue and costs, and what explains the gap to actual?
 
 ## Run in this order
+Install the packages with `pip install -r requirements.txt`, then open the notebooks in Jupyter.
+
 1. `ryanair_01_data.ipynb`: collects 18 quarters, checks the totals and saves them to CSV and SQLite
 2. `ryanair_02_forecast.ipynb`: tests three methods, forecasts H1 FY27 and Q3 FY27
 3. `ryanair_03_variance.ipynb`: explains the H1 FY27 variance and draws the dashboard
